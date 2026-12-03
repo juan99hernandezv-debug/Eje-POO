@@ -3,4 +3,8 @@ public class Estudiante2 {
     int edad;
     double promedio;
     Jornada jornada;
+
+    void saludar() {
+        System.out.println("Hola, soy " + nombre);
+    }
 }
